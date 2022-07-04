@@ -1,4 +1,18 @@
-## The project
+# Index
+
+- [The project](#the-project)
+    - [Preparing the environment](#preparing-the-environment)
+    - [Docker](#docker)
+- [Dependency Injection](#dependency-injection)
+    - [Diferent endpoints mappings](#diferent-endpoints-mappings)
+- [Logging](#logging)
+    - [Healthchecks](#healthchecks)
+- [Security](#security)
+- [Tests](#tests)
+
+***
+
+# The project
 The project is made as a study showcase, where i'm using diferent libraries and ways of solving problems.
 
 In the API project, i'm using .NET 6, AutoMapper, FluentValidations, Identity, Swashbuckle, EntityFrameworkCore, Dapper and Serilog.
@@ -16,7 +30,14 @@ Update-Database -Context ProductsContext
 Update-Database -Context IdentityContext
 ```
 
-## Dependency injection
+## Docker
+```
+<under development>
+```
+
+***
+
+# Dependency injection
 
 The project have an interface called IDefinition, where every class that is derived from it is mapping endpoints or services for the app.
 Those endpoints and services are captured by ApplicationConfigurationsExtensions.cs using the assembly, then mapped for the application in the defined order (because of the middlewares, we need to define the order).
@@ -220,7 +241,7 @@ namespace ProductsInventory.API.Application.Commands
 }
 ```
 
-## Logging
+# Logging
 The application logs are made using Segilog and saving in the database (table name is LogAPI). The configuration is in **LoggerConfiguration.cs**.<br>
 The app have a LoggingMiddleware to log every request there are not from healthchecks.
 
@@ -306,17 +327,16 @@ public class LoggerMiddleware
 <under development>
 ```
 
-## Security
+***
+
+# Security
 ```
 <under development>
 ```
 
-## Docker
-```
-<under development>
-```
+***
 
-## Tests
+# Tests
 ```
 <under development>
 ```
