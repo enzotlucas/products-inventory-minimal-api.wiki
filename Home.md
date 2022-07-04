@@ -248,7 +248,7 @@ namespace ProductsInventory.API.Application.Commands
 ```
 
 # Logging
-The application logs are made using Segilog and saving in the database (table name is LogAPI). The configuration is in **LoggerConfiguration.cs**.<br>
+The application logs are made using Serilog and saving in the database (table name is LogAPI). The configuration is in **LoggerConfiguration.cs**.<br>
 The app have a LoggingMiddleware to log every request there are not from healthchecks.
 
 **LoggerConfiguration.cs**
