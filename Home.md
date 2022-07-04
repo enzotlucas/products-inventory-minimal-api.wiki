@@ -1,6 +1,7 @@
 # Index
 
 - [The project](#the-project)
+    - [Project organization](#project-organization)
     - [Preparing the environment](#preparing-the-environment)
     - [Docker](#docker)
 - [Dependency Injection](#dependency-injection)
@@ -17,6 +18,11 @@ The project is made as a study showcase, where i'm using diferent libraries and 
 
 In the API project, i'm using .NET 6, AutoMapper, FluentValidations, Identity, Swashbuckle, EntityFrameworkCore, Dapper and Serilog.
 In the tests project, i'm using xUnit, NSubstitute and FluentAssertions.
+
+## Project organization
+The project uses a architecture based on clean architecture, with CQRS, as shown below:
+
+![image](https://user-images.githubusercontent.com/81045171/177216098-e0682596-eabd-454d-9f27-b58820f0b399.png)
 
 ## Preparing the environment:
 First, we need to create the database, using this commands:
