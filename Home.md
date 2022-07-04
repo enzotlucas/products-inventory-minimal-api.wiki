@@ -22,7 +22,7 @@ In the tests project, i'm using xUnit, NSubstitute and FluentAssertions.
 ## Project organization
 The project uses a architecture based on clean architecture, with CQRS, as shown below:
 
-![image](https://user-images.githubusercontent.com/81045171/177216098-e0682596-eabd-454d-9f27-b58820f0b399.png)
+![image](https://user-images.githubusercontent.com/81045171/177218816-da3323a9-9060-467c-919b-343818d430b6.png)
 
 ## Preparing the environment:
 First, we need to create the database, using this commands:
