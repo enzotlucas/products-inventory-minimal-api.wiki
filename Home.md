@@ -1,4 +1,4 @@
-# Index
+# Contents
 
 - [The project](#the-project)
     - [Project organization](#project-organization)
