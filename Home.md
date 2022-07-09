@@ -3,6 +3,8 @@
 - [The project](#the-project)
     - [Project organization](#project-organization)
     - [Preparing the environment](#preparing-the-environment)
+        - [Visual Studio](#visual-studio)
+        - [Visual Studio Code](#visual-studio-code)
     - [Docker](#docker)
 - [Dependency Injection](#dependency-injection)
     - [Diferent endpoints mappings](#diferent-endpoints-mappings)
@@ -25,7 +27,9 @@ The project uses a architecture based on clean architecture, with CQRS, as shown
 ![image](https://user-images.githubusercontent.com/81045171/177218816-da3323a9-9060-467c-919b-343818d430b6.png)
 
 ## Preparing the environment:
-First, we need to create the database, using this commands:
+### Visual Studio
+If you are using Visual Studio, execute the commands below on the Package Manager Console. </br>
+To open the console, go to Tools > Library Package Manager > Package Manager Console.
 
 ```bash
 # PowerShell:
@@ -35,6 +39,27 @@ Add-Migration InitialIdentity -Context IdentityContext -o "Infrastructure/Identi
 Update-Database -Context ProductsContext
 Update-Database -Context IdentityContext
 ```
+Then, you are able to run the project.
+
+-------------------------------------------------------------------
+
+### Visual Studio Code
+If you are using Visual Studio Code, execute the commands below on the terminal.
+```bash
+# .Net CLI:
+dotnet ef migrations add InitialDatabase -c ProductsContext -o "Infrastructure/Data/Migrations"
+dotnet ef migrations add InitialIdentity -c IdentityContext -o "Infrastructure/Identity/Migrations"
+
+dotnet ef database update -c ProductsContext
+dotnet ef database update -c IdentityContext
+```
+Then, you are able to run using the command:
+```bash
+dotnet run --project ProductsInventory.API
+```
+
+The project will open the Swagger on localhost:5125/swagger/index.html
+
 
 ## Docker
 ```
